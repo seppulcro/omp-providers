@@ -1,0 +1,22 @@
+{
+	"name": "omp-providers",
+	"version": "1.1.0",
+	"description": "Widget below the prompt: one row per configured provider with its role, live activity, quota windows and share of the work",
+	"type": "module",
+	"omp": {
+		"extensions": ["./src/index.ts"],
+		"settings": {
+			"agentsShortcut": {
+				"type": "string",
+				"default": "ctrl+alt+p",
+				"description": "Shortcut that shows or hides the agent rows under each provider (restart omp after changing)"
+			},
+			"agents": {
+				"type": "enum",
+				"values": ["expanded", "collapsed"],
+				"default": "expanded",
+				"description": "Whether agent rows start shown (expanded) or hidden (collapsed)"
+			}
+		}
+	}
+}
